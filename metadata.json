@@ -1,0 +1,8 @@
+{
+  "name": "Ratchaburi Labor Ward Nurse Scheduler",
+  "description": "Automated labor ward nurse scheduling system with medical compliance checks, Excel exports, and LINE Notify alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
